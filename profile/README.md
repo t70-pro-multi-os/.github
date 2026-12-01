@@ -1,5 +1,9 @@
 # T70 Pro Multi-OS
 
+> **AI slop.** Nearly all of the code and text in this organization was
+> written by AI coding agents, with one person directing them and trying the
+> results on the tablet. Expect mistakes, and read before you flash anything.
+
 Windows and Ubuntu Touch on the **Teclast T70 Pro** tablet (MediaTek Helio
 G100, MT6789; stock firmware G3D1 V1.08, Android 16).
 
