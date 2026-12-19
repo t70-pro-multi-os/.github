@@ -55,18 +55,20 @@ Wi-Fi, Bluetooth, sound and phone calls work. Android apps run in Waydroid
 with an Android 16 image (in progress).
 
 The forks keep their upstream history, with the T70 Pro's changes on the
-`t70pro` branch. The device port itself (kernel, rootfs recipe, build
-scripts) is not public yet.
+`t70pro` branch. The device port,
+[ubuntu-touch-t70pro](https://github.com/t70-pro-multi-os/ubuntu-touch-t70pro),
+holds the rootfs recipe, the build scripts and the commit each fork is built
+at.
 
 | Area | Repositories |
 |---|---|
 | Shell | [lomiri](https://github.com/t70-pro-multi-os/lomiri), [lomiri-app-launch](https://github.com/t70-pro-multi-os/lomiri-app-launch), [lomiri-notifications](https://github.com/t70-pro-multi-os/lomiri-notifications), [lomiri-url-dispatcher](https://github.com/t70-pro-multi-os/lomiri-url-dispatcher), [lomiri-indicator-network](https://github.com/t70-pro-multi-os/lomiri-indicator-network), [lomiri-indicator-location](https://github.com/t70-pro-multi-os/lomiri-indicator-location), [ayatana-indicator-sound-packaging](https://github.com/t70-pro-multi-os/ayatana-indicator-sound-packaging), [ayatana-indicator-bluetooth-packaging](https://github.com/t70-pro-multi-os/ayatana-indicator-bluetooth-packaging) |
 | Settings | [lomiri-system-settings](https://github.com/t70-pro-multi-os/lomiri-system-settings), [lomiri-system-settings-cellular](https://github.com/t70-pro-multi-os/lomiri-system-settings-cellular), [lomiri-system-settings-phone](https://github.com/t70-pro-multi-os/lomiri-system-settings-phone), [lomiri-system-settings-extras](https://github.com/t70-pro-multi-os/lomiri-system-settings-extras), [lomiri-schemas](https://github.com/t70-pro-multi-os/lomiri-schemas) |
-| Display and graphics | [lomiri-system-compositor](https://github.com/t70-pro-multi-os/lomiri-system-compositor), [mir1-packaging](https://github.com/t70-pro-multi-os/mir1-packaging), [mir2-packaging](https://github.com/t70-pro-multi-os/mir2-packaging), [qtmir](https://github.com/t70-pro-multi-os/qtmir), [mir-android2-platform](https://github.com/t70-pro-multi-os/mir-android2-platform), [libhybris](https://github.com/t70-pro-multi-os/libhybris), [libhybris-packaging](https://github.com/t70-pro-multi-os/libhybris-packaging), [ubuntu-touch-apps](https://github.com/t70-pro-multi-os/ubuntu-touch-apps) (`hybris-vulkan`) |
+| Display and graphics | [lomiri-system-compositor](https://github.com/t70-pro-multi-os/lomiri-system-compositor), [mir1-packaging](https://github.com/t70-pro-multi-os/mir1-packaging), [mir2-packaging](https://github.com/t70-pro-multi-os/mir2-packaging), [qtmir](https://github.com/t70-pro-multi-os/qtmir), [mir-android2-platform](https://github.com/t70-pro-multi-os/mir-android2-platform), [libhybris](https://github.com/t70-pro-multi-os/libhybris), [libhybris-packaging](https://github.com/t70-pro-multi-os/libhybris-packaging), [mesa](https://github.com/t70-pro-multi-os/mesa), [ubuntu-touch-apps](https://github.com/t70-pro-multi-os/ubuntu-touch-apps) (`hybris-vulkan`) |
 | Input and Korean | [lomiri-keyboard](https://github.com/t70-pro-multi-os/lomiri-keyboard), [maliit-framework-packaging](https://github.com/t70-pro-multi-os/maliit-framework-packaging), [ubuntu-touch-korean](https://github.com/t70-pro-multi-os/ubuntu-touch-korean) |
 | Phone, power, sound, system | [lomiri-telephony-service](https://github.com/t70-pro-multi-os/lomiri-telephony-service), [ofono-apndb-plugin](https://github.com/t70-pro-multi-os/ofono-apndb-plugin), [repowerd](https://github.com/t70-pro-multi-os/repowerd), [pulseaudio-modules-droid-packaging](https://github.com/t70-pro-multi-os/pulseaudio-modules-droid-packaging), [lxc-android-config](https://github.com/t70-pro-multi-os/lxc-android-config), [halium_bootable_recovery](https://github.com/t70-pro-multi-os/halium_bootable_recovery/tree/t70pro) |
 | Apps | [libertine](https://github.com/t70-pro-multi-os/libertine), [lomiri-filemanager-app](https://github.com/t70-pro-multi-os/lomiri-filemanager-app), [ubuntu-touch-apps](https://github.com/t70-pro-multi-os/ubuntu-touch-apps) (`lomiri-appimage`, `widevine-arm64`) |
-| Android apps (Waydroid) | [waydroid-packaging](https://github.com/t70-pro-multi-os/waydroid-packaging), [waydroid-sensors](https://github.com/t70-pro-multi-os/waydroid-sensors/tree/t70pro), [waydroid-halium](https://github.com/t70-pro-multi-os/waydroid-halium) (`waydroid-bt-proxy`) |
+| Android apps (Waydroid) | [waydroid-packaging](https://github.com/t70-pro-multi-os/waydroid-packaging) (with `waydroid-bt-proxy`), [waydroid-sensors](https://github.com/t70-pro-multi-os/waydroid-sensors/tree/t70pro) |
 
 ## License
 
